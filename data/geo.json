@@ -1,0 +1,1054 @@
+{
+ "Yosemite Valley": {
+  "elevation_m": 1230,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Grand Canyon": {
+  "elevation_m": 1009,
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "Banff National Park": {
+  "elevation_m": 2119,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Niagara Falls": {
+  "elevation_m": 179,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Glacier Bay": {
+  "elevation_m": 865,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Antelope Canyon": {
+  "elevation_m": 1335,
+  "best_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Moraine Lake": {
+  "elevation_m": 1853,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Iguazu Falls": {
+  "elevation_m": 162,
+  "best_months": [
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "Torres del Paine": {
+  "elevation_m": 112,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Salar de Uyuni": {
+  "elevation_m": 3654,
+  "best_months": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "Machu Picchu Sanctuary": {
+  "elevation_m": 2436,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Amazon Rainforest": {
+  "elevation_m": 50,
+  "best_months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "Perito Moreno Glacier": {
+  "elevation_m": 478,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Galapagos Islands": {
+  "elevation_m": 5,
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "Plitvice Lakes": {
+  "elevation_m": 819,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Lofoten Islands": {
+  "elevation_m": 0,
+  "best_months": [
+   2,
+   3,
+   6,
+   7,
+   8
+  ]
+ },
+ "Geiranger Fjord": {
+  "elevation_m": 135,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Cliffs of Moher": {
+  "elevation_m": 0,
+  "best_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Giant's Causeway": {
+  "elevation_m": 0,
+  "best_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Dolomites": {
+  "elevation_m": 2913,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Matterhorn": {
+  "elevation_m": 4263,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Jungfrau-Aletsch": {
+  "elevation_m": 4082,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Lake Bled": {
+  "elevation_m": 508,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Skaftafell": {
+  "elevation_m": 93,
+  "best_months": [
+   6,
+   7,
+   8
+  ]
+ },
+ "Landmannalaugar": {
+  "elevation_m": 619,
+  "best_months": [
+   7,
+   8
+  ]
+ },
+ "Gullfoss": {
+  "elevation_m": 181,
+  "best_months": [
+   6,
+   7,
+   8
+  ]
+ },
+ "Santorini Caldera": {
+  "elevation_m": 101,
+  "best_months": [
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Meteora": {
+  "elevation_m": 374,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Pamukkale": {
+  "elevation_m": 276,
+  "best_months": [
+   4,
+   5,
+   9,
+   10
+  ]
+ },
+ "Cappadocia": {
+  "elevation_m": 1102,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Serengeti": {
+  "elevation_m": 1469,
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Mount Kilimanjaro": {
+  "elevation_m": 5828,
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Victoria Falls": {
+  "elevation_m": 882,
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "Sossusvlei": {
+  "elevation_m": 575,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Okavango Delta": {
+  "elevation_m": 961,
+  "best_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Table Mountain": {
+  "elevation_m": 1065,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Avenue of the Baobabs": {
+  "elevation_m": 17,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Everest Base Camp": {
+  "elevation_m": 5282,
+  "best_months": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ]
+ },
+ "Annapurna Sanctuary": {
+  "elevation_m": 4127,
+  "best_months": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ]
+ },
+ "Ha Long Bay": {
+  "elevation_m": 0,
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "Zhangjiajie": {
+  "elevation_m": 592,
+  "best_months": [
+   4,
+   5,
+   9,
+   10
+  ]
+ },
+ "Guilin Karst": {
+  "elevation_m": 153,
+  "best_months": [
+   4,
+   5,
+   9,
+   10
+  ]
+ },
+ "Jiuzhaigou Valley": {
+  "elevation_m": 2482,
+  "best_months": [
+   9,
+   10,
+   11
+  ]
+ },
+ "Mount Fuji": {
+  "elevation_m": 3736,
+  "best_months": [
+   7,
+   8,
+   11,
+   12,
+   1
+  ]
+ },
+ "Yakushima": {
+  "elevation_m": 1252,
+  "best_months": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ]
+ },
+ "Hallasan": {
+  "elevation_m": 1864,
+  "best_months": [
+   4,
+   5,
+   10,
+   11
+  ]
+ },
+ "Komodo National Park": {
+  "elevation_m": 150,
+  "best_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Mount Bromo": {
+  "elevation_m": 2177,
+  "best_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Raja Ampat": {
+  "elevation_m": 98,
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "Puerto Princesa Underground River": {
+  "elevation_m": 725,
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "Maldives Atolls": {
+  "elevation_m": 0,
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "Great Barrier Reef": {
+  "elevation_m": 0,
+  "best_months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "Uluru": {
+  "elevation_m": 825,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Milford Sound": {
+  "elevation_m": 0,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Tongariro Crossing": {
+  "elevation_m": 1750,
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "Doubtful Sound": {
+  "elevation_m": 0,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Seven Lakes of Marguzor": {
+  "elevation_m": 2868,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Charyn Canyon": {
+  "elevation_m": 947,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Issyk-Kul": {
+  "elevation_m": 1607,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Aydarkul Lake": {
+  "elevation_m": 245,
+  "best_months": [
+   4,
+   5,
+   9,
+   10
+  ]
+ },
+ "Chimgan Mountains": {
+  "elevation_m": 1419,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   1,
+   2
+  ]
+ },
+ "Zion Canyon": {
+  "elevation_m": 1775,
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "Yellowstone Grand Prismatic": {
+  "elevation_m": 2214,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Denali": {
+  "elevation_m": 6144,
+  "best_months": [
+   6,
+   7,
+   8
+  ]
+ },
+ "Havasu Falls": {
+  "elevation_m": 878,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Lake Louise": {
+  "elevation_m": 1541,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Cabot Trail": {
+  "elevation_m": 486,
+  "best_months": [
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Pantanal": {
+  "elevation_m": 93,
+  "best_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Lencois Maranhenses": {
+  "elevation_m": 10,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Atacama Valley of the Moon": {
+  "elevation_m": 2378,
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "Cocora Valley": {
+  "elevation_m": 2392,
+  "best_months": [
+   12,
+   1,
+   2,
+   6,
+   7,
+   8
+  ]
+ },
+ "Angel Falls": {
+  "elevation_m": 1470,
+  "best_months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "Tikal": {
+  "elevation_m": 303,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "Fingal's Cave": {
+  "elevation_m": 0,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Isle of Skye Fairy Pools": {
+  "elevation_m": 74,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Hallstatt": {
+  "elevation_m": 519,
+  "best_months": [
+   5,
+   6,
+   9,
+   10,
+   12
+  ]
+ },
+ "Plateau of Lake Como": {
+  "elevation_m": 197,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Calanques": {
+  "elevation_m": 67,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Vatnajokull Ice Cave": {
+  "elevation_m": 8,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Preikestolen": {
+  "elevation_m": 401,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Triglav National Park": {
+  "elevation_m": 2741,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Bialowieza Forest": {
+  "elevation_m": 162,
+  "best_months": [
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Danube Delta": {
+  "elevation_m": 2,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Etosha Pan": {
+  "elevation_m": 1081,
+  "best_months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Bwindi Impenetrable Forest": {
+  "elevation_m": 2101,
+  "best_months": [
+   6,
+   7,
+   8,
+   12,
+   1,
+   2
+  ]
+ },
+ "Ngorongoro Crater": {
+  "elevation_m": 1759,
+  "best_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "Drakensberg Amphitheatre": {
+  "elevation_m": 2282,
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "Dead Sea": {
+  "elevation_m": -427,
+  "best_months": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ]
+ },
+ "Wadi Rum": {
+  "elevation_m": 956,
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "Socotra Dragon Blood Trees": {
+  "elevation_m": 243,
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "Hunza Valley": {
+  "elevation_m": 2234,
+  "best_months": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "Fairy Meadows": {
+  "elevation_m": 3271,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Spiti Valley": {
+  "elevation_m": 3656,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Valley of Flowers": {
+  "elevation_m": 3549,
+  "best_months": [
+   7,
+   8,
+   9
+  ]
+ },
+ "Sundarbans": {
+  "elevation_m": 3,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Sigiriya": {
+  "elevation_m": 280,
+  "best_months": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Bagan Plains": {
+  "elevation_m": 70,
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ "Phong Nha Caves": {
+  "elevation_m": 1,
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "Mount Kinabalu": {
+  "elevation_m": 3951,
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Hokkaido Shiretoko": {
+  "elevation_m": 886,
+  "best_months": [
+   2,
+   7,
+   8,
+   9
+  ]
+ },
+ "Altai Mountains": {
+  "elevation_m": 2347,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "Nuratau Mountains": {
+  "elevation_m": 588,
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "Fuji Five Lakes": {
+  "elevation_m": 852,
+  "best_months": [
+   4,
+   5,
+   10,
+   11
+  ]
+ },
+ "Ustyurt Plateau": {
+  "elevation_m": 202,
+  "best_months": [
+   4,
+   5,
+   9,
+   10
+  ]
+ },
+ "Svaneti Towers": {
+  "elevation_m": 1572,
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ }
+}

@@ -1,0 +1,842 @@
+[
+ {
+  "id": 1,
+  "name": "Yosemite Valley",
+  "country": "United States",
+  "status": "approved",
+  "lat": 37.7456,
+  "lon": -119.5936
+ },
+ {
+  "id": 2,
+  "name": "Grand Canyon",
+  "country": "United States",
+  "status": "approved",
+  "lat": 36.1069,
+  "lon": -112.1129
+ },
+ {
+  "id": 3,
+  "name": "Banff National Park",
+  "country": "Canada",
+  "status": "approved",
+  "lat": 51.4968,
+  "lon": -115.9281
+ },
+ {
+  "id": 4,
+  "name": "Niagara Falls",
+  "country": "Canada",
+  "status": "approved",
+  "lat": 43.0962,
+  "lon": -79.0377
+ },
+ {
+  "id": 5,
+  "name": "Glacier Bay",
+  "country": "United States",
+  "status": "approved",
+  "lat": 58.6658,
+  "lon": -136.9002
+ },
+ {
+  "id": 6,
+  "name": "Antelope Canyon",
+  "country": "United States",
+  "status": "approved",
+  "lat": 36.8619,
+  "lon": -111.3743
+ },
+ {
+  "id": 7,
+  "name": "Moraine Lake",
+  "country": "Canada",
+  "status": "approved",
+  "lat": 51.3217,
+  "lon": -116.186
+ },
+ {
+  "id": 8,
+  "name": "Iguazu Falls",
+  "country": "Argentina",
+  "status": "approved",
+  "lat": -25.6953,
+  "lon": -54.4367
+ },
+ {
+  "id": 9,
+  "name": "Torres del Paine",
+  "country": "Chile",
+  "status": "approved",
+  "lat": -51.2534,
+  "lon": -72.34
+ },
+ {
+  "id": 10,
+  "name": "Salar de Uyuni",
+  "country": "Bolivia",
+  "status": "approved",
+  "lat": -20.1338,
+  "lon": -67.4891
+ },
+ {
+  "id": 11,
+  "name": "Machu Picchu Sanctuary",
+  "country": "Peru",
+  "status": "approved",
+  "lat": -13.1631,
+  "lon": -72.545
+ },
+ {
+  "id": 12,
+  "name": "Amazon Rainforest",
+  "country": "Brazil",
+  "status": "approved",
+  "lat": -3.4653,
+  "lon": -62.2159
+ },
+ {
+  "id": 13,
+  "name": "Perito Moreno Glacier",
+  "country": "Argentina",
+  "status": "approved",
+  "lat": -50.4967,
+  "lon": -73.1377
+ },
+ {
+  "id": 14,
+  "name": "Galapagos Islands",
+  "country": "Ecuador",
+  "status": "approved",
+  "lat": -0.9538,
+  "lon": -90.9656
+ },
+ {
+  "id": 15,
+  "name": "Plitvice Lakes",
+  "country": "Croatia",
+  "status": "approved",
+  "lat": 44.8654,
+  "lon": 15.582
+ },
+ {
+  "id": 16,
+  "name": "Lofoten Islands",
+  "country": "Norway",
+  "status": "approved",
+  "lat": 68.2,
+  "lon": 14.5667
+ },
+ {
+  "id": 17,
+  "name": "Geiranger Fjord",
+  "country": "Norway",
+  "status": "approved",
+  "lat": 62.1049,
+  "lon": 7.2058
+ },
+ {
+  "id": 18,
+  "name": "Cliffs of Moher",
+  "country": "Ireland",
+  "status": "approved",
+  "lat": 52.9715,
+  "lon": -9.4309
+ },
+ {
+  "id": 19,
+  "name": "Giant's Causeway",
+  "country": "United Kingdom",
+  "status": "approved",
+  "lat": 55.2408,
+  "lon": -6.5116
+ },
+ {
+  "id": 20,
+  "name": "Dolomites",
+  "country": "Italy",
+  "status": "approved",
+  "lat": 46.4102,
+  "lon": 11.844
+ },
+ {
+  "id": 21,
+  "name": "Matterhorn",
+  "country": "Switzerland",
+  "status": "approved",
+  "lat": 45.9763,
+  "lon": 7.6586
+ },
+ {
+  "id": 22,
+  "name": "Jungfrau-Aletsch",
+  "country": "Switzerland",
+  "status": "approved",
+  "lat": 46.5372,
+  "lon": 7.9626
+ },
+ {
+  "id": 23,
+  "name": "Lake Bled",
+  "country": "Slovenia",
+  "status": "approved",
+  "lat": 46.3683,
+  "lon": 14.1146
+ },
+ {
+  "id": 24,
+  "name": "Skaftafell",
+  "country": "Iceland",
+  "status": "approved",
+  "lat": 64.016,
+  "lon": -16.975
+ },
+ {
+  "id": 25,
+  "name": "Landmannalaugar",
+  "country": "Iceland",
+  "status": "approved",
+  "lat": 63.9833,
+  "lon": -19.0667
+ },
+ {
+  "id": 26,
+  "name": "Gullfoss",
+  "country": "Iceland",
+  "status": "approved",
+  "lat": 64.3271,
+  "lon": -20.1199
+ },
+ {
+  "id": 27,
+  "name": "Santorini Caldera",
+  "country": "Greece",
+  "status": "approved",
+  "lat": 36.3932,
+  "lon": 25.4615
+ },
+ {
+  "id": 28,
+  "name": "Meteora",
+  "country": "Greece",
+  "status": "approved",
+  "lat": 39.7217,
+  "lon": 21.6306
+ },
+ {
+  "id": 29,
+  "name": "Pamukkale",
+  "country": "Turkey",
+  "status": "approved",
+  "lat": 37.9203,
+  "lon": 29.121
+ },
+ {
+  "id": 30,
+  "name": "Cappadocia",
+  "country": "Turkey",
+  "status": "approved",
+  "lat": 38.6431,
+  "lon": 34.8289
+ },
+ {
+  "id": 31,
+  "name": "Serengeti",
+  "country": "Tanzania",
+  "status": "approved",
+  "lat": -2.3333,
+  "lon": 34.8333
+ },
+ {
+  "id": 32,
+  "name": "Mount Kilimanjaro",
+  "country": "Tanzania",
+  "status": "approved",
+  "lat": -3.0674,
+  "lon": 37.3556
+ },
+ {
+  "id": 33,
+  "name": "Victoria Falls",
+  "country": "Zambia",
+  "status": "approved",
+  "lat": -17.9243,
+  "lon": 25.8572
+ },
+ {
+  "id": 34,
+  "name": "Sossusvlei",
+  "country": "Namibia",
+  "status": "approved",
+  "lat": -24.7276,
+  "lon": 15.3406
+ },
+ {
+  "id": 35,
+  "name": "Okavango Delta",
+  "country": "Botswana",
+  "status": "approved",
+  "lat": -19.2833,
+  "lon": 22.9
+ },
+ {
+  "id": 36,
+  "name": "Table Mountain",
+  "country": "South Africa",
+  "status": "approved",
+  "lat": -33.9628,
+  "lon": 18.4098
+ },
+ {
+  "id": 37,
+  "name": "Avenue of the Baobabs",
+  "country": "Madagascar",
+  "status": "approved",
+  "lat": -20.2506,
+  "lon": 44.4189
+ },
+ {
+  "id": 38,
+  "name": "Everest Base Camp",
+  "country": "Nepal",
+  "status": "approved",
+  "lat": 28.0026,
+  "lon": 86.8528
+ },
+ {
+  "id": 39,
+  "name": "Annapurna Sanctuary",
+  "country": "Nepal",
+  "status": "approved",
+  "lat": 28.53,
+  "lon": 83.878
+ },
+ {
+  "id": 40,
+  "name": "Ha Long Bay",
+  "country": "Vietnam",
+  "status": "approved",
+  "lat": 20.9101,
+  "lon": 107.1839
+ },
+ {
+  "id": 41,
+  "name": "Zhangjiajie",
+  "country": "China",
+  "status": "approved",
+  "lat": 29.3249,
+  "lon": 110.4343
+ },
+ {
+  "id": 42,
+  "name": "Guilin Karst",
+  "country": "China",
+  "status": "approved",
+  "lat": 25.2736,
+  "lon": 110.29
+ },
+ {
+  "id": 43,
+  "name": "Jiuzhaigou Valley",
+  "country": "China",
+  "status": "approved",
+  "lat": 33.26,
+  "lon": 103.918
+ },
+ {
+  "id": 44,
+  "name": "Mount Fuji",
+  "country": "Japan",
+  "status": "approved",
+  "lat": 35.3606,
+  "lon": 138.7274
+ },
+ {
+  "id": 45,
+  "name": "Yakushima",
+  "country": "Japan",
+  "status": "approved",
+  "lat": 30.36,
+  "lon": 130.5
+ },
+ {
+  "id": 46,
+  "name": "Hallasan",
+  "country": "South Korea",
+  "status": "approved",
+  "lat": 33.3617,
+  "lon": 126.5292
+ },
+ {
+  "id": 47,
+  "name": "Komodo National Park",
+  "country": "Indonesia",
+  "status": "approved",
+  "lat": -8.55,
+  "lon": 119.49
+ },
+ {
+  "id": 48,
+  "name": "Mount Bromo",
+  "country": "Indonesia",
+  "status": "approved",
+  "lat": -7.9425,
+  "lon": 112.953
+ },
+ {
+  "id": 49,
+  "name": "Raja Ampat",
+  "country": "Indonesia",
+  "status": "approved",
+  "lat": -0.5,
+  "lon": 130.5
+ },
+ {
+  "id": 50,
+  "name": "Puerto Princesa Underground River",
+  "country": "Philippines",
+  "status": "approved",
+  "lat": 10.1667,
+  "lon": 118.9167
+ },
+ {
+  "id": 51,
+  "name": "Maldives Atolls",
+  "country": "Maldives",
+  "status": "approved",
+  "lat": 3.2028,
+  "lon": 73.2207
+ },
+ {
+  "id": 52,
+  "name": "Great Barrier Reef",
+  "country": "Australia",
+  "status": "approved",
+  "lat": -18.2871,
+  "lon": 147.6992
+ },
+ {
+  "id": 53,
+  "name": "Uluru",
+  "country": "Australia",
+  "status": "approved",
+  "lat": -25.3444,
+  "lon": 131.0369
+ },
+ {
+  "id": 54,
+  "name": "Milford Sound",
+  "country": "New Zealand",
+  "status": "approved",
+  "lat": -44.6414,
+  "lon": 167.8974
+ },
+ {
+  "id": 55,
+  "name": "Tongariro Crossing",
+  "country": "New Zealand",
+  "status": "approved",
+  "lat": -39.1333,
+  "lon": 175.65
+ },
+ {
+  "id": 56,
+  "name": "Doubtful Sound",
+  "country": "New Zealand",
+  "status": "approved",
+  "lat": -45.3,
+  "lon": 167
+ },
+ {
+  "id": 57,
+  "name": "Seven Lakes of Marguzor",
+  "country": "Tajikistan",
+  "status": "approved",
+  "lat": 39.1,
+  "lon": 68.1
+ },
+ {
+  "id": 58,
+  "name": "Charyn Canyon",
+  "country": "Kazakhstan",
+  "status": "approved",
+  "lat": 43.35,
+  "lon": 79.0833
+ },
+ {
+  "id": 59,
+  "name": "Issyk-Kul",
+  "country": "Kyrgyzstan",
+  "status": "approved",
+  "lat": 42.45,
+  "lon": 77.25
+ },
+ {
+  "id": 60,
+  "name": "Aydarkul Lake",
+  "country": "Uzbekistan",
+  "status": "approved",
+  "lat": 40.8667,
+  "lon": 66.9167
+ },
+ {
+  "id": 61,
+  "name": "Chimgan Mountains",
+  "country": "Uzbekistan",
+  "status": "approved",
+  "lat": 41.55,
+  "lon": 70.0167
+ },
+ {
+  "id": 62,
+  "name": "Zion Canyon",
+  "country": "United States",
+  "status": "approved",
+  "lat": 37.2982,
+  "lon": -113.0263
+ },
+ {
+  "id": 63,
+  "name": "Yellowstone Grand Prismatic",
+  "country": "United States",
+  "status": "approved",
+  "lat": 44.5251,
+  "lon": -110.8383
+ },
+ {
+  "id": 64,
+  "name": "Denali",
+  "country": "United States",
+  "status": "approved",
+  "lat": 63.0692,
+  "lon": -151.007
+ },
+ {
+  "id": 65,
+  "name": "Havasu Falls",
+  "country": "United States",
+  "status": "approved",
+  "lat": 36.2554,
+  "lon": -112.6985
+ },
+ {
+  "id": 66,
+  "name": "Lake Louise",
+  "country": "Canada",
+  "status": "approved",
+  "lat": 51.4254,
+  "lon": -116.1773
+ },
+ {
+  "id": 67,
+  "name": "Cabot Trail",
+  "country": "Canada",
+  "status": "approved",
+  "lat": 46.75,
+  "lon": -60.65
+ },
+ {
+  "id": 68,
+  "name": "Pantanal",
+  "country": "Brazil",
+  "status": "approved",
+  "lat": -17.65,
+  "lon": -57.45
+ },
+ {
+  "id": 69,
+  "name": "Lencois Maranhenses",
+  "country": "Brazil",
+  "status": "approved",
+  "lat": -2.4833,
+  "lon": -43.1333
+ },
+ {
+  "id": 70,
+  "name": "Atacama Valley of the Moon",
+  "country": "Chile",
+  "status": "approved",
+  "lat": -22.97,
+  "lon": -68.26
+ },
+ {
+  "id": 71,
+  "name": "Cocora Valley",
+  "country": "Colombia",
+  "status": "approved",
+  "lat": 4.637,
+  "lon": -75.489
+ },
+ {
+  "id": 72,
+  "name": "Angel Falls",
+  "country": "Venezuela",
+  "status": "approved",
+  "lat": 5.9672,
+  "lon": -62.5362
+ },
+ {
+  "id": 73,
+  "name": "Tikal",
+  "country": "Guatemala",
+  "status": "approved",
+  "lat": 17.222,
+  "lon": -89.6237
+ },
+ {
+  "id": 74,
+  "name": "Fingal's Cave",
+  "country": "United Kingdom",
+  "status": "approved",
+  "lat": 56.4333,
+  "lon": -6.3417
+ },
+ {
+  "id": 75,
+  "name": "Isle of Skye Fairy Pools",
+  "country": "United Kingdom",
+  "status": "approved",
+  "lat": 57.25,
+  "lon": -6.2667
+ },
+ {
+  "id": 76,
+  "name": "Hallstatt",
+  "country": "Austria",
+  "status": "approved",
+  "lat": 47.5622,
+  "lon": 13.6493
+ },
+ {
+  "id": 77,
+  "name": "Plateau of Lake Como",
+  "country": "Italy",
+  "status": "approved",
+  "lat": 46.016,
+  "lon": 9.257
+ },
+ {
+  "id": 78,
+  "name": "Calanques",
+  "country": "France",
+  "status": "approved",
+  "lat": 43.2148,
+  "lon": 5.441
+ },
+ {
+  "id": 79,
+  "name": "Vatnajokull Ice Cave",
+  "country": "Iceland",
+  "status": "approved",
+  "lat": 64.049,
+  "lon": -16.18
+ },
+ {
+  "id": 80,
+  "name": "Preikestolen",
+  "country": "Norway",
+  "status": "approved",
+  "lat": 58.9863,
+  "lon": 6.19
+ },
+ {
+  "id": 81,
+  "name": "Triglav National Park",
+  "country": "Slovenia",
+  "status": "approved",
+  "lat": 46.3786,
+  "lon": 13.8364
+ },
+ {
+  "id": 82,
+  "name": "Bialowieza Forest",
+  "country": "Poland",
+  "status": "approved",
+  "lat": 52.7,
+  "lon": 23.8667
+ },
+ {
+  "id": 83,
+  "name": "Danube Delta",
+  "country": "Romania",
+  "status": "approved",
+  "lat": 45.15,
+  "lon": 29.5
+ },
+ {
+  "id": 84,
+  "name": "Etosha Pan",
+  "country": "Namibia",
+  "status": "approved",
+  "lat": -18.856,
+  "lon": 16.329
+ },
+ {
+  "id": 85,
+  "name": "Bwindi Impenetrable Forest",
+  "country": "Uganda",
+  "status": "approved",
+  "lat": -1.05,
+  "lon": 29.7
+ },
+ {
+  "id": 86,
+  "name": "Ngorongoro Crater",
+  "country": "Tanzania",
+  "status": "approved",
+  "lat": -3.1618,
+  "lon": 35.5878
+ },
+ {
+  "id": 87,
+  "name": "Drakensberg Amphitheatre",
+  "country": "South Africa",
+  "status": "approved",
+  "lat": -28.75,
+  "lon": 28.9
+ },
+ {
+  "id": 88,
+  "name": "Dead Sea",
+  "country": "Jordan",
+  "status": "approved",
+  "lat": 31.559,
+  "lon": 35.4732
+ },
+ {
+  "id": 89,
+  "name": "Wadi Rum",
+  "country": "Jordan",
+  "status": "approved",
+  "lat": 29.575,
+  "lon": 35.42
+ },
+ {
+  "id": 90,
+  "name": "Socotra Dragon Blood Trees",
+  "country": "Yemen",
+  "status": "approved",
+  "lat": 12.4634,
+  "lon": 53.8237
+ },
+ {
+  "id": 91,
+  "name": "Hunza Valley",
+  "country": "Pakistan",
+  "status": "approved",
+  "lat": 36.3167,
+  "lon": 74.65
+ },
+ {
+  "id": 92,
+  "name": "Fairy Meadows",
+  "country": "Pakistan",
+  "status": "approved",
+  "lat": 35.39,
+  "lon": 74.58
+ },
+ {
+  "id": 93,
+  "name": "Spiti Valley",
+  "country": "India",
+  "status": "approved",
+  "lat": 32.246,
+  "lon": 78.035
+ },
+ {
+  "id": 94,
+  "name": "Valley of Flowers",
+  "country": "India",
+  "status": "approved",
+  "lat": 30.728,
+  "lon": 79.605
+ },
+ {
+  "id": 95,
+  "name": "Sundarbans",
+  "country": "Bangladesh",
+  "status": "approved",
+  "lat": 21.9497,
+  "lon": 89.1833
+ },
+ {
+  "id": 96,
+  "name": "Sigiriya",
+  "country": "Sri Lanka",
+  "status": "approved",
+  "lat": 7.957,
+  "lon": 80.7603
+ },
+ {
+  "id": 97,
+  "name": "Bagan Plains",
+  "country": "Myanmar",
+  "status": "approved",
+  "lat": 21.1717,
+  "lon": 94.8585
+ },
+ {
+  "id": 98,
+  "name": "Phong Nha Caves",
+  "country": "Vietnam",
+  "status": "approved",
+  "lat": 17.59,
+  "lon": 106.28
+ },
+ {
+  "id": 99,
+  "name": "Mount Kinabalu",
+  "country": "Malaysia",
+  "status": "approved",
+  "lat": 6.075,
+  "lon": 116.5583
+ },
+ {
+  "id": 100,
+  "name": "Hokkaido Shiretoko",
+  "country": "Japan",
+  "status": "approved",
+  "lat": 44.07,
+  "lon": 145.15
+ },
+ {
+  "id": 101,
+  "name": "Altai Mountains",
+  "country": "Mongolia",
+  "status": "approved",
+  "lat": 48.5,
+  "lon": 89.8
+ },
+ {
+  "id": 102,
+  "name": "Nuratau Mountains",
+  "country": "Uzbekistan",
+  "status": "rejected",
+  "lat": 40.6,
+  "lon": 66.8
+ },
+ {
+  "id": 103,
+  "name": "Fuji Five Lakes",
+  "country": "Japan",
+  "status": "pending",
+  "lat": 35.5,
+  "lon": 138.7667
+ },
+ {
+  "id": 104,
+  "name": "Ustyurt Plateau",
+  "country": "Uzbekistan",
+  "status": "pending",
+  "lat": 43.5,
+  "lon": 56
+ },
+ {
+  "id": 105,
+  "name": "Svaneti Towers",
+  "country": "Georgia",
+  "status": "pending",
+  "lat": 43.05,
+  "lon": 42.7167
+ }
+]

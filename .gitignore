@@ -1,0 +1,27 @@
+# dependencies and builds
+node_modules/
+client/dist/
+__pycache__/
+
+# local database, backups (contain password hashes) and logs
+server/.pgdata/
+server/backups/
+*.log
+
+# personal study notes and course templates
+docs/ATLAS_explained*
+docs/explained.template.html
+docs/build_explained.py
+docs/Шпаргалка*
+docs/templates/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# design-tool working files
+client/.impeccable/
